@@ -1,0 +1,8 @@
+{
+  "name": "Remix SpectraSDR",
+  "description": "RTL-SDR spectrum analyzer with wideband frequency sweeping, waterfall display, Android USB OTG RTL2832U driver, and rtl_tcp client.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

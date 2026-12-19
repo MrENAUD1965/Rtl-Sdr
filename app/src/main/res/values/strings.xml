@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">SpectraSDR</string>
+    <string name="nav_analyzer">Analyzer</string>
+    <string name="nav_sweep">Sweep &amp; RF</string>
+    <string name="nav_library">Library</string>
+    <string name="nav_drivers">Drivers</string>
+    <string name="mode_live_span">Live Span</string>
+    <string name="mode_sweep_range">Sweep Range</string>
+    <string name="source_usb">USB OTG</string>
+    <string name="source_tcp">RTL-TCP</string>
+    <string name="action_start">Start</string>
+    <string name="action_stop">Pause</string>
+    <string name="action_peak_snap">Snap Peak</string>
+    <string name="action_bookmark">Bookmark</string>
+    <string name="action_connect">Connect</string>
+    <string name="action_disconnect">Disconnect</string>
+    <string name="usb_scan">Scan USB</string>
+</resources>

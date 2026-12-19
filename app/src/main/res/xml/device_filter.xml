@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Realtek RTL2832U / RTL-SDR Blog V3, V4, V5 & Generic DVB-T Dongles -->
+    <usb-device vendor-id="3034" product-id="10296" /> <!-- 0x0BDA:0x2838 Generic RTL2832U OEM / RTL-SDR Blog -->
+    <usb-device vendor-id="3034" product-id="10290" /> <!-- 0x0BDA:0x2832 Generic RTL2832U -->
+    <usb-device vendor-id="3277" product-id="169" />   <!-- 0x0CCD:0x00A9 Terratec Cinergy T Stick Black -->
+    <usb-device vendor-id="3277" product-id="179" />   <!-- 0x0CCD:0x00B3 Terratec NOXON DAB/DAB+ -->
+    <usb-device vendor-id="3277" product-id="215" />   <!-- 0x0CCD:0x00D7 Terratec Cinergy T Stick+ -->
+    <usb-device vendor-id="8013" product-id="47107" /> <!-- 0x1F4D:0xB803 Sweex DVB-T USB -->
+    <usb-device vendor-id="7449" product-id="4353" />  <!-- 0x1D19:0x1101 Dexatek DK DVB-T Dongle -->
+    <usb-device vendor-id="7449" product-id="4354" />  <!-- 0x1D19:0x1102 Dexatek DK mini DVB-T -->
+    <usb-device vendor-id="6235" product-id="34354" /> <!-- 0x185B:0x8632 Compro Videomate U620F -->
+    <usb-device vendor-id="1112" product-id="28680" /> <!-- 0x0458:0x707F Genius TVGo DVB-T03 -->
+</resources>
